@@ -8,11 +8,21 @@ jjdone() {
   jj abandon --retain-bookmarks "(::$1 | $1::) ~ ::$mb"
   jj b forget --include-remotes "$1"
 }
+# fetch a remote branch and move ahead of it
+# use default branch if unspecified
+jjpull() {
+  local mb=${DEFAULT_BRANCH:-main}
+  local b="${1:-$mb}"
+  jj fetch "$b"
+  jj new "$b"
+}
 
-# manually set dynamic completions for jjdone
-function _jjdone() {
+# manually set dynamic completions for jjdone & jjpull
+function _jjbookmarks() {
   local -a bookmarks
-  bookmarks=($(jj b list -T 'self.name() ++ " "'))
+  bookmarks=($(jj --quiet b list -T 'self.name() ++ " "'))
   _values 'bookmarks' $bookmarks
 }
-compdef _jjdone jjdone
+compdef _jjbookmarks jjdone
+compdef _jjbookmarks jjpull
+
