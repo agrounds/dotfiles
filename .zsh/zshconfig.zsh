@@ -11,7 +11,7 @@ export PATH
 # enable colors in ls output
 export CLICOLOR=1
 # Customize ls colors
-export LSCOLORS=GxFxCxDxBxegedabagaced
+export LSCOLORS=GxFxCxDxBxegedabagacad
 zstyle ':completion:*' list-colors ${(s.:.)LSCOLORS}
 
 # colorize plugin
