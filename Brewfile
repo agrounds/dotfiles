@@ -18,7 +18,7 @@ brew "starship"
 brew "uv"
 brew "zsh-autosuggestions"
 
-cask "docker"
+cask "docker-desktop"
 cask "font-jetbrains-mono-nerd-font"
 cask "maccy"
 cask "monitorcontrol"
