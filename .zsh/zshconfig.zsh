@@ -1,8 +1,11 @@
 set -o vi
 bindkey -v '^?' backward-delete-char
 
+export PNPM_HOME="$HOME/Library/pnpm"
+
 path=(
   "/opt/homebrew/opt/python/libexec/bin"
+  "$PNPM_HOME/bin"
   "$HOME/bin"
   "$HOME/.local/bin"
   "$HOME/.cargo/bin"
@@ -37,13 +40,6 @@ source <(fzf --zsh)
 
 # change title of diff2html page
 alias prettydiff='diff2html -t "diff2html"'
-
-# pnpm
-export PNPM_HOME="$HOME/Library/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
-esac
 
 # mise
 eval "$(mise activate zsh)"
