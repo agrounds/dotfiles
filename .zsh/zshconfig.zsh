@@ -1,4 +1,5 @@
 set -o vi
+bindkey -v '^?' backward-delete-char
 
 path=(
   "/opt/homebrew/opt/python/libexec/bin"
@@ -51,6 +52,6 @@ source <(COMPLETE=zsh jj)
 
 # misc
 alias clpbcopy='tr -d "\n" | pbcopy'
-alias hg='history | grep'
+alias hg='history 0 | grep'
 alias kill-dock='killall Dock'
 alias rand-uuid='uv run python -c "import uuid; print(uuid.uuid4())"'
