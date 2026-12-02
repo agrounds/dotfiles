@@ -5,6 +5,7 @@ path=(
   "/opt/homebrew/opt/python/libexec/bin"
   "$HOME/bin"
   "$HOME/.local/bin"
+  "$HOME/.cargo/bin"
   $path
 )
 export PATH
