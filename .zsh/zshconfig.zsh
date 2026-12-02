@@ -5,6 +5,7 @@ export PNPM_HOME="$HOME/Library/pnpm"
 
 path=(
   "/opt/homebrew/opt/python/libexec/bin"
+  "/opt/homebrew/opt/rustup/bin"
   "$PNPM_HOME/bin"
   "$HOME/bin"
   "$HOME/.local/bin"
