@@ -16,6 +16,9 @@ safecopy .config/mise/config.copy.toml "$HOME/.config/mise/config.toml"
 safecopy .gitconfig "$HOME/.gitconfig"
 safecopy .gitignore_global "$HOME/.gitignore_global"
 
+createdir "$HOME/.config/jj"
+safecopy .config/mise/config.copy.toml "$HOME/.config/jj/config.toml"
+
 safecopy .vimrc "$HOME/.vimrc"
 createdir "$HOME/.vim/pack/tpope/start"
 safeclone git@github.com:tpope/vim-sensible.git "$HOME/.vim/pack/tpope/start/vim-sensible"
