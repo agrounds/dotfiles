@@ -1,3 +1,5 @@
+# completion dirs must be in fpath prior to running compinit
+fpath=($HOME/.docker/completions $fpath)
 autoload -Uz compinit
 compinit
 
