@@ -34,7 +34,12 @@ ZSHZ_NO_RESOLVE_SYMLINKS=1
 # save an unreasonably large amount of zsh history
 export HISTSIZE=999999999
 export SAVEHIST=$HISTSIZE
-setopt hist_ignore_all_dups
+setopt SHARE_HISTORY
+setopt EXTENDED_HISTORY
+setopt INC_APPEND_HISTORY
+
+# allow comments during interactive shells
+setopt INTERACTIVE_COMMENTS
 
 # iterm2 shell integration
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
