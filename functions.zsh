@@ -6,7 +6,7 @@ function createdir() {
 
 # copy a to b if b does not already exist, and log it
 function safecopy() {
-  [ ! -e "$2" ] && echo "copying $1 to $2" && cp "$1" "$2"
+  [ ! -e "${@[-1]}" ] && echo "copying ${@[-2]} to ${@[-1]}" && cp "$@"
 }
 
 # like safecopy, but cloning a git repo instead

@@ -22,3 +22,5 @@ safecopy .config/jj/config.toml "$HOME/.config/jj/config.toml"
 safecopy .vimrc "$HOME/.vimrc"
 createdir "$HOME/.vim/pack/tpope/start"
 safeclone git@github.com:tpope/vim-sensible.git "$HOME/.vim/pack/tpope/start/vim-sensible"
+
+safecopy -R .config/nvim "$HOME/.config/nvim"
